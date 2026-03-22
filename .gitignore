@@ -7,3 +7,7 @@ __pycache__/
 *.png
 *.jpg
 .ipynb_checkpoints/
+*.tar
+*.pt
+*.model
+*.npy
