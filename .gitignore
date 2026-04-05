@@ -1,0 +1,13 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+*.pkl
+*.gz
+*.png
+*.jpg
+.ipynb_checkpoints/
+*.tar
+*.pt
+*.model
+*.npy
